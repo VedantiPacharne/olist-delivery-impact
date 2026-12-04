@@ -30,3 +30,50 @@ ORDER BY n DESC;
 | approved | 2 |
 
 **Observation:** [The orders table contains 96,478 delivered orders, making delivery the dominant order status, while the remaining orders are distributed across shipped, canceled, unavailable, invoiced, processing, created, and approved statuses.]
+
+
+### B. Delivered orders missing a delivery date (should be tiny)
+
+
+**SQL Query:**
+```sql
+SELECT COUNT(*) FROM orders 
+WHERE order_status='delivered' AND order_delivered_customer_date IS NULL;
+```
+
+**Observation:** [There were 8 such orders.]
+
+
+### C. Orders with more than one review (needs dedupe)
+
+
+**SQL Query:**
+```sql
+SELECT COUNT(*) FROM (SELECT order_id FROM reviews GROUP BY order_id HAVING COUNT(*) > 1) x;
+```
+
+**Observation:** [It identified 547 counts orders that have duplicate reviews
+ie A total of 547 orders have more than one review, indicating potential duplicate review records that may require deduplication before analysis..]
+
+
+### D. Date range
+
+
+**SQL Query:**
+```sql
+SELECT MIN(order_purchase_timestamp), MAX(order_purchase_timestamp) FROM orders;
+```
+
+**Observation:** [Olist orders dataset covers purchases from 4 September 2016 to 17 October 2018, representing approximately two years of order history.]
+
+
+### E. E. Orders with no review
+
+
+**SQL Query:**
+```sql
+SELECT COUNT(*) FROM orders o LEFT JOIN reviews r ON r.order_id = o.order_id WHERE r.order_id IS NULL;
+
+```
+
+**Observation:** [A total of 768 orders have no matching customer review in the reviews table.]
