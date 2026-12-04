@@ -94,3 +94,8 @@ h.	As a CX lead, I want complaint themes, so I can see what's driving bad review
 i.	As an executive, I want 4 headline KPIs on one page.
 j.	As an analyst, I want to filter by date, state and delay bucket.
 
+## Assumptions
+
+1. Only the latest review will be considered when an order has multiple reviews.
+2. Only delivered orders will be included when calculating late delivery performance.
+
