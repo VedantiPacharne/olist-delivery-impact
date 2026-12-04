@@ -18,14 +18,15 @@ ORDER BY n DESC;
 
 **Results:**
 
-order_status	n
-delivered	96478
-shipped	1107
-canceled	625
-unavailable	609
-invoiced	314
-processing	301
-created	5
-approved	2
+| order_status | n |
+| :--- | ---: |
+| delivered | 96478 |
+| shipped | 1107 |
+| canceled | 625 |
+| unavailable | 609 |
+| invoiced | 314 |
+| processing | 301 |
+| created | 5 |
+| approved | 2 |
 
-**Observation:** [Write one sentence about which order status has the highest count.]
+**Observation:** [The orders table contains 96,478 delivered orders, making delivery the dominant order status, while the remaining orders are distributed across shipped, canceled, unavailable, invoiced, processing, created, and approved statuses.]
