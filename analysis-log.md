@@ -106,3 +106,9 @@ SELECT COUNT(*) FROM orders o LEFT JOIN reviews r ON r.order_id = o.order_id WHE
 
 - **Result:** Late delivery rates fluctuated month by month, reaching a peak of 21.36% in March 2018. November 2017 also showed a sharp increase to 14.31%.
 - **Manager takeaway:** The operations team should investigate the reasons for late delivery spikes, especially in November 2017 and February–March 2018. Higher order volumes may have contributed to delays, but this needs further investigation.
+
+
+**Q5 – First Delivery Experience vs Repeat Purchase**
+
+- **Result:** Customers whose first order arrived on time had a 3.05% repeat purchase rate, compared with 2.50% for customers whose first order was late.
+- **Manager takeaway:** Late first deliveries are associated with a slightly lower repeat purchase rate, but the difference is small. Olist should focus on improving delivery experience while recognising that other factors may influence repeat purchases.
