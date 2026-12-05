@@ -100,3 +100,9 @@ SELECT COUNT(*) FROM orders o LEFT JOIN reviews r ON r.order_id = o.order_id WHE
 
 - **Result:** The top-ranked seller has a late delivery rate of 34.88% across 43 orders, compared with the overall late delivery rate of 8.13%.
 - **Manager takeaway:** Olist should investigate sellers with consistently high late delivery rates and identify whether their shipping processes need improvement.
+
+
+**Q4 – Monthly Late Delivery Trend**
+
+- **Result:** Late delivery rates fluctuated month by month, reaching a peak of 21.36% in March 2018. November 2017 also showed a sharp increase to 14.31%.
+- **Manager takeaway:** The operations team should investigate the reasons for late delivery spikes, especially in November 2017 and February–March 2018. Higher order volumes may have contributed to delays, but this needs further investigation.
