@@ -77,3 +77,15 @@ SELECT COUNT(*) FROM orders o LEFT JOIN reviews r ON r.order_id = o.order_id WHE
 ```
 
 **Observation:** [A total of 768 orders have no matching customer review in the reviews table.]
+
+
+
+
+5 Dec 2026
+
+
+**SQL ANALYSIS**
+**Q1 – Overall Late Rate**
+
+- **Result:** Out of 96,203 delivered orders, 7,822 were late, giving an overall late delivery rate of 8.13%.
+- **Manager takeaway:** Most orders were delivered on time, but around 8 out of every 100 were late. The operations team should investigate where these delays are concentrated.
