@@ -89,3 +89,14 @@ SELECT COUNT(*) FROM orders o LEFT JOIN reviews r ON r.order_id = o.order_id WHE
 
 - **Result:** Out of 96,203 delivered orders, 7,822 were late, giving an overall late delivery rate of 8.13%.
 - **Manager takeaway:** Most orders were delivered on time, but around 8 out of every 100 were late. The operations team should investigate where these delays are concentrated.
+
+
+**Q2 – Delivery Delay vs Customer Review Score**
+
+- **Result:** Average review scores decrease from 4.29 for on-time orders to 1.70 for orders delayed by 8+ days. The 1-star review percentage increases from 6.60% to 69.81%.
+- **Manager takeaway:** Longer delivery delays are strongly associated with lower customer satisfaction. The operations team should prioritise investigating orders with delays of 4 or more days.
+
+**Q3 – Seller-wise Late Delivery Analysis**
+
+- **Result:** The top-ranked seller has a late delivery rate of 34.88% across 43 orders, compared with the overall late delivery rate of 8.13%.
+- **Manager takeaway:** Olist should investigate sellers with consistently high late delivery rates and identify whether their shipping processes need improvement.
