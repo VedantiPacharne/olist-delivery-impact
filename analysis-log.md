@@ -117,4 +117,6 @@ SELECT COUNT(*) FROM orders o LEFT JOIN reviews r ON r.order_id = o.order_id WHE
 
 
 **1. Python Statistical Validation – your Mann-Whitney U test, p-value and effect size.**
+
+
 **2. Power BI Dashboard Completion – the two dashboard pages you built and the key visuals.**
