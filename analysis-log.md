@@ -67,7 +67,7 @@ SELECT MIN(order_purchase_timestamp), MAX(order_purchase_timestamp) FROM orders;
 **Observation:** [Olist orders dataset covers purchases from 4 September 2016 to 17 October 2018, representing approximately two years of order history.]
 
 
-### E. E. Orders with no review
+### E. Orders with no review
 
 
 **SQL Query:**
@@ -108,7 +108,13 @@ SELECT COUNT(*) FROM orders o LEFT JOIN reviews r ON r.order_id = o.order_id WHE
 - **Manager takeaway:** The operations team should investigate the reasons for late delivery spikes, especially in November 2017 and February–March 2018. Higher order volumes may have contributed to delays, but this needs further investigation.
 
 
+
 **Q5 – First Delivery Experience vs Repeat Purchase**
 
 - **Result:** Customers whose first order arrived on time had a 3.05% repeat purchase rate, compared with 2.50% for customers whose first order was late.
 - **Manager takeaway:** Late first deliveries are associated with a slightly lower repeat purchase rate, but the difference is small. Olist should focus on improving delivery experience while recognising that other factors may influence repeat purchases.
+
+
+
+**1. Python Statistical Validation – your Mann-Whitney U test, p-value and effect size.**
+**2. Power BI Dashboard Completion – the two dashboard pages you built and the key visuals.**
